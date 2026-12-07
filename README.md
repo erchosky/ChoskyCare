@@ -1,5 +1,10 @@
 # ChoskyCare
 
+Otra de mis herramientas para el Mac. La idea es ver qué está ocupando el disco, localizar archivos grandes, revisar aplicaciones que ya no usas y encontrar los restos que van dejando por ahí.
+
+Tiene una parte para analizar el almacenamiento y otra para gestionar el software instalado. Todo se procesa en local y tú decides qué se elimina. Nada de esos programas que prometen acelerar la RAM mágicamente o te ponen un porcentaje inventado de lo limpio que está tu Mac.
+
+
 Una aplicación nativa para revisar el espacio del Mac, explorar archivos grandes y gestionar aplicaciones, cachés y restos.
 
 Storage Care muestra qué ocupa el disco; Software Care ayuda a revisar el software instalado. El análisis se realiza localmente y cada limpieza requiere una decisión del usuario.
