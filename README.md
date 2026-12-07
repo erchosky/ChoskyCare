@@ -13,6 +13,10 @@ Storage Care muestra qué ocupa el disco; Software Care ayuda a revisar el softw
 
 ---
 
+## Por dónde empezaría
+
+Yo empezaría por el análisis del disco y bajaría a una carpeta de ejemplo hasta entender de dónde sale el tamaño. En la otra vista puedes revisar una aplicación y los archivos asociados antes de tomar una decisión. Ese paso de revisar cada cosa es el que quería mantener visible.
+
 ## Criterios de funcionamiento
 
 - Nada se borra automáticamente.
